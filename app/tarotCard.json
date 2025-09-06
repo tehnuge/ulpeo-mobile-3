@@ -1,0 +1,201 @@
+
+{"tarotCard": 
+    {
+        "id": "1",
+        "name": "The Fool",
+        "imgURL": "theFool",
+        "reading": "Reading #1 for the moon in 75 words blah blah",
+        "diveDeeper": "dive deper 3 bullet points letcc lol"
+    }
+}
+//         {
+//             "id": "2",
+//             "name": "The Magician",
+//             "imgURL": "theMagician",
+//             "readings": {
+//                 "reading1": "Reading #1 for the Empress",
+//                 "reading2": "Reading #2 for the Empress"
+//             }
+//         },
+//         {
+//             "id": "3",
+//             "name": "Death",
+//             "imgURL": "death",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         },
+//         {
+//             "id": "4",
+//             "name": "Judgement",
+//             "imgURL": "judgement",
+//             "readings": {
+//                 "reading1": "Reading #1 for the Empress",
+//                 "reading2": "Reading #2 for the Empress"
+//             }
+//         },
+//         {
+//             "id": "5",
+//             "name": "Justice",
+//             "imgURL": "justice",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         },
+//         {
+//             "id": "6",
+//             "name": "Strength",
+//             "imgURL": "strength",
+//             "readings": {
+//                 "reading1": "Reading #1 for the Empress",
+//                 "reading2": "Reading #2 for the Empress"
+//             }
+//         },
+//         {
+//             "id": "7",
+//             "name": "Temperance",
+//             "imgURL": "temperance",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         },
+//         {
+//             "id": "8",
+//             "name": "The Chariot",
+//             "imgURL": "theChariot",
+//             "readings": {
+//                 "reading1": "Reading #1 for the Empress",
+//                 "reading2": "Reading #2 for the Empress"
+//             }
+//         },
+//         {
+//             "id": "9",
+//             "name": "The Devil",
+//             "imgURL": "theDevil",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         },
+//         {
+//             "id": "10",
+//             "name": "The Emperor",
+//             "imgURL": "theEmperor",
+//             "readings": {
+//                 "reading1": "Reading #1 for the Empress",
+//                 "reading2": "Reading #2 for the Empress"
+//             }
+//         },
+//         {
+//             "id": "11",
+//             "name": "The Empress",
+//             "imgURL": "theEmpress",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         },
+//         {
+//             "id": "12",
+//             "name": "The Hanged Man",
+//             "imgURL": "theHangedMan",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         },
+//         {
+//             "id": "13",
+//             "name": "The Hermit",
+//             "imgURL": "theHermit",
+//             "readings": {
+//                 "reading1": "Reading #1 for the Empress",
+//                 "reading2": "Reading #2 for the Empress"
+//             }
+//         },
+//         {
+//             "id": "14",
+//             "name": "The Hierophant",
+//             "imgURL": "theHierophant",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         },
+//         {
+//             "id": "15",
+//             "name": "The High Priestess",
+//             "imgURL": "theHighPriestess",
+//             "readings": {
+//                 "reading1": "Reading #1 for the Empress",
+//                 "reading2": "Reading #2 for the Empress"
+//             }
+//         },
+//         {
+//             "id": "16",
+//             "name": "The Lovers",
+//             "imgURL": "theLovers",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         },
+//         {
+//             "id": "17",
+//             "name": "The Moon",
+//             "imgURL": "theMoon",
+//             "readings": {
+//                 "reading1": "Reading #1 for the Empress",
+//                 "reading2": "Reading #2 for the Empress"
+//             }
+//         },
+//         {
+//             "id": "18",
+//             "name": "The Star",
+//             "imgURL": "theStar",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         },
+//         {
+//             "id": "19",
+//             "name": "The Sun",
+//             "imgURL": "theSun",
+//             "readings": {
+//                 "reading1": "Reading #1 for the Empress",
+//                 "reading2": "Reading #2 for the Empress"
+//             }
+//         },
+//         {
+//             "id": "20",
+//             "name": "The Tower",
+//             "imgURL": "theTower",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         },
+//         {
+//             "id": "21",
+//             "name": "The World",
+//             "imgURL": "theWorld",
+//             "readings": {
+//                 "reading1": "Reading #1 for the Empress",
+//                 "reading2": "Reading #2 for the Empress"
+//             }
+//         },
+//         {
+//             "id": "22",
+//             "name": "Wheel Of Fortune",
+//             "imgURL": "wheelOfFortune",
+//             "readings": {
+//                 "reading1": "Reading #1 for the moon",
+//                 "reading2": "Reading #2 for the moon"
+//             }
+//         }
+//     ]
+// }
